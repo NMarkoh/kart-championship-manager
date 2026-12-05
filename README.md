@@ -1,6 +1,6 @@
-# Go Kart Championship Manager
+# LapDash *(formerly Go Kart Championship Manager)*
 
-A cloud-native, multi-organization rental karting championship, race-night timing, and standings platform built with **Angular 19**, **TypeScript**, **Tailwind CSS v4**, and **Google Firebase**.
+A cloud-native, multi-league rental karting championship, race-night timing, and standings platform built with **Angular 19**, **TypeScript**, **Tailwind CSS v4**, and **Google Firebase**.
 
 This public repository hosts **user & self-hosting documentation**, the **versioned changelog**, and **self-hostable release archives** (both **Stable** and **Pre-release / Unstable** builds) so anyone can download a release and run their own instance on their own Firebase project.
 
@@ -10,12 +10,12 @@ This public repository hosts **user & self-hosting documentation**, the **versio
 
 ## Highlights
 
-- **Multi-Organization League Hub & Unified Management**: Public discovery, closed join requests (with approve-and-link), time-limited or unlimited-use private invite links, self-serve Organization creation, and a unified Settings & Manage workspace with account-owned plan tiers (`free`, `pro`, `venue`).
-- **Championships, Series & Drop-Round Scoring**: Persistent org navigation, engraved `P1`–`P3` podiums, flexible scoring rules, per-session overrides, DNF fastest-lap rules, explicit penalties, countback tie-breakers, drop rounds, and CSV standings export.
+- **Multi-League Hub & Unified Management**: Public discovery, closed join requests (with approve-and-link), time-limited or unlimited-use private invite links, self-serve League creation, and a unified Settings & Manage workspace with account-owned plan tiers (`free`, `pro`, `venue`).
+- **Championships, Series & Drop-Round Scoring**: Persistent League navigation, engraved `P1`–`P3` podiums, flexible scoring rules, per-session overrides, DNF fastest-lap rules, explicit penalties, countback tie-breakers, drop rounds, and CSV standings export.
 - **Race-Night Operations**: Chronological session directory, Edit-gated Quick Edit results grid with fastest-lap highlighting and live points preview, Kart Draw with saved default pools, Paste Results parser, and automatic track lap-record recomputation.
 - **Driver Roster & Profile Claiming**: Bulk driver import, soft-archiving, single-use driver claim invites, staff merge/swap workflows preserving race history, Teams, and Driver Profiles.
 - **Tracks, Detail Pages & Global Track Catalog**: Dedicated circuit detail views, multi-layout venue tracks, per-layout/class lap records, uniform data entry, and 1-click import from a shared circuit directory.
-- **Arcade Paddock Theme & Isolated Admin Console**: Customizable global and org-level accent theme presets, plus a standalone `platform-admin` app on a separate Firebase Hosting target for managing organizations, account plan tiers, users, global tracks, and platform banners.
+- **Arcade Paddock Theme & Isolated Admin Console**: Customizable global and League-level accent theme presets, plus a standalone `platform-admin` app on a separate Firebase Hosting target for managing Leagues, account plan tiers, users, Global Tracks, and platform banners.
 
 ---
 

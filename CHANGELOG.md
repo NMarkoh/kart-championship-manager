@@ -1,7 +1,19 @@
 # Changelog
 
-All notable releases of **Go Kart Championship Manager** are documented here.
+All notable releases of **LapDash** *(formerly Go Kart Championship Manager)* are documented here.
 Versions marked **(Pre-release / Unstable)** are pre-`1.0.0` or pre-release snapshots intended for testing; versions marked **(Stable)** are production-ready releases.
+
+---
+
+## [v0.8.0] - 2026-12-05 (Pre-release / Unstable)
+
+### Added
+- **Public LapDash Landing Page & Entry Flow (`#151`)**: Dedicated dark-mode telemetry landing page at `/` (instant first paint, zero Firestore reads, interactive Standings / Race Pass / Lap Records preview, scroll-triggered reveals, sharp straight-edged motorsport geometry), `/welcome`, `/leagues` (`?create=1` create-league deep link), `/league/:leagueId/*`, and backward-compatible `/org/**` → `/league/**` redirects.
+- **Extensible Runtime FR/EN i18n (`#152`, ADR 0004)**: Lightweight signal-based `I18nService`, `t` pipe, and `ld-language-switcher` (`EN | FR`) in `@lapdash/shared-ui`, with bundled `en-CA` and `fr-CA` Quebec karting dictionaries, browser locale auto-detection, and `localStorage` persistence.
+- **Brand Lockup & Version Badge**: Reusable `<ld-brand-lockup>` SVG mark inheriting `--arcade-accent`, SVG favicons, and `LAPDASH_APP_VERSION` badge in hero banners.
+
+### Changed
+- **LapDash Monorepo Rebrand (`#90`)**: Renamed `@gkcm/*` → `@lapdash/*` and `gkcm-*` → `ld-*` across libraries and UI apps (keeping Firestore `/organizations` and `/events` collection paths intact for live data), updated `user-app` / `platform-admin` titles and metadata, and documented straight-edged `rounded-none` geometry in `docs/design-system.md`.
 
 ---
 
