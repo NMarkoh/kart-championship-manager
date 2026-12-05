@@ -5,6 +5,38 @@ Versions marked **(Pre-release / Unstable)** are pre-`1.0.0` or pre-release snap
 
 ---
 
+## [v0.7.5] - 2026-12-05 (Pre-release / Unstable)
+
+### Changed
+- **Unified Arcade Paddock Design System**: Consolidated `@theme` tokens and `@layer components` primitives (`.paddock-card`, `.paddock-input`, `.paddock-input-sm`, `.paddock-btn-*`, `.paddock-table`) inside `@gkcm/shared-ui`, removed `!important` utility overrides in `user-app`, promoted `EmptyStateComponent` (`gkcm-empty-state`) to `@gkcm/shared-ui`, replaced remaining hand-rolled modals/broadcast strips/search bars with shared primitives, and aligned `platform-admin` with Arcade Paddock tokens and `red-*` error states.
+
+### Fixed
+- **Private Organization Visibility on Hub "All" Tab**: Signed-in members now see their private organizations alongside public and closed organizations under the **All** tab (with deduplicated counts matching the Hub hero stat), while **Public** and **Closed** filters remain strictly isolated.
+- **Organization Ownership Quota Reconciliation (`ownedOrgIds`)**: Added an on-demand Admin SDK reconciliation script (`scripts/reconcile-owned-orgs.mjs`), updated Platform Admin plan sync to match organizations by `ownerUid`, added drift indicators and a **Sync Owned Orgs** action in Platform Admin, and updated Firestore Security Rules and schema tests to permit Platform Admin `ownedOrgIds` reconciliation.
+
+---
+
+## [v0.7.4] - 2026-12-03 (Pre-release / Unstable)
+
+### Added
+- **Dedicated Track Detail Page**: Full circuit profiles with layout specifications, rental/fleet kart models, venue amenities, and per-layout/class track lap records.
+- **Unified Organization Settings & Manage + Account-Owned Plan Tiers**: Consolidated general metadata, branding, join requests, invites, and staff management with quick-jump anchors and account-owned plan tiers (`free`, `pro`, `venue`) synced across owned organizations.
+- **Driver Claiming Overhaul & Staff Merge**: Approve-and-link join requests, single-use driver claim invite links, and staff driver merge/swap workflows that preserve race history.
+- **Time-Limited & Unlimited-Use Organization Invites**: Support for configurable expiration windows and unlimited-use invite links with automatic driver roster entry creation on redemption.
+- **Global Accent Theme Presets & Org Color Picker Parity**: Curated Arcade Paddock theme presets in Platform Admin and matching organization-level accent customization.
+- **Persistent Org Navigation & Visual Polish**: Persistent organization header and navigation inside championship views, engraved `P1`–`P3` podium medals, and full-click interactive cards.
+
+### Changed
+- **Shared UI & Feature Modularization**: Bootstrapped `@gkcm/shared-ui` primitives and split major feature pages (`account`, `org-hub`, `roster`, `tracks`, `sessions`, `championship-detail`) into focused sub-components.
+- **Uniform Track Data Entry & Normalization**: Standardized track surface, layout length, turns, and operating hours inputs and display across both `user-app` and `platform-admin`.
+- **Race Control Results Editing**: Gated session result editing behind an explicit Edit toggle, removed numeric input spinners, and added fastest-lap row highlighting.
+
+### Fixed
+- **Repository-Wide Layout & Spacing Audit**: Added explicit `:host` display modes across components, moved modals and conditionally-empty blocks out of `space-y-*` containers, removed `<br>` spacing hacks, eliminated duplicate hero footer borders, and raised sticky-header anchor offsets.
+- **Legacy Account Hydration & Roster Sync**: Auto-upgraded legacy v1 user documents prior to organization creation, preserved race history on member removal or self-leave, and deduplicated staff/driver lists.
+
+---
+
 ## [v0.7.2] - 2026-11-28 (Pre-release / Unstable)
 
 ### Fixed
