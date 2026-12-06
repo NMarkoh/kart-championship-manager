@@ -5,6 +5,22 @@ Versions marked **(Pre-release / Unstable)** are pre-`1.0.0` or pre-release snap
 
 ---
 
+## [v0.8.2] - 2026-12-06 (Pre-release / Unstable)
+
+### Added
+- **Machined Daylight Design System & Light/Dark/Auto Display Modes (`#158`–`#162`, `#174`–`#178`, ADR 0005)**: Replaced Arcade Paddock with the sharp-angled Machined Daylight design language across `user-app` and `platform-admin`, added per-device `DisplayModeService` (`light` / `dark` / `auto`) with navbar toggle and `localStorage` persistence, bundled self-hosted fonts (`Barlow Condensed`, `Inter`, `JetBrains Mono`), added dual-mode accent preview in Platform Admin, and completed UI polish across `/leagues`, League Overview, Championships, Tracks, and Roster.
+- **Offline Paddock PWA (`#91`)**: Added `@angular/service-worker`, Firestore `persistentLocalCache` for offline resilience at low-signal karting tracks, and an offline status banner.
+- **Event Reservations Schema & Security Rules (`#92`)**: Added waitlist, manual `paymentStatus`, RSVP deadlines, and backward-compatible Firestore security rules on event opt-ins.
+- **Global Real Names, Guided Region Picker & Admin User Fields**: Added real-name profile fields, guided region selector, and expanded user management fields in Platform Admin.
+
+### Changed
+- **Retired Classic Landing & Legacy Stylesheet (`#162`)**: Removed the legacy Arcade Paddock landing experiment switcher and `arcade-paddock.css`.
+
+### Fixed
+- **Driver Swap/Merge Modal (`#157`)**: Moved the driver swap/merge panel into the shared modal shell so newly registered user accounts can be reliably merged with existing roster drivers.
+
+---
+
 ## [v0.8.0] - 2026-12-05 (Pre-release / Unstable)
 
 ### Added
