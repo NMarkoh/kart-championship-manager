@@ -5,6 +5,23 @@ Versions marked **(Pre-release / Unstable)** are pre-`1.0.0` or pre-release snap
 
 ---
 
+## [v0.8.3] - 2026-12-07 (Pre-release / Unstable)
+
+### Added
+- **Waitlist FIFO Queue & Manual Payment Tracker (`#93`)**: Auto-waitlisting on full Rounds in strict FIFO order (`createdAt`), highlighted open-spot promotion prompts, 1-click **Promote** & `Unpaid`/`Pending`/`Paid` toggles for Hosts and Stewards, Reservation cutoff deadlines (`rsvpDeadlineAt`), entry fee notes (`entryFeeNotes`), and confirmed-only starting grid sync.
+- **Driver Paddock Pass (`#94`)**: Mobile-first trackside card on upcoming Rounds for linked Drivers showing Reservation status, waitlist position, payment badge, entry fee instructions, League Track & Google Maps link, chronological Session timetable, Driver class, and per-session assigned kart number.
+- **League Avatar & Admin Branding Moderation (`#181`)**: Shared `LeagueAvatarComponent` (`ld-league-avatar`) with `https://`-only URLs and initials fallback across `/leagues`, the League workspace header, and League Settings live preview; removed `bannerUrl` input; added Platform Admin one-shot **Clear Branding** and **Force Private** moderation actions backed by tightened `firestore.rules`.
+- **Inline Championship Switcher (`#187`)**: Accessible dropdown in the Championship header to jump directly between Championships within the same League while preserving permitted tabs.
+- **User-Facing `/changelog` Page (`#185`)**: Bilingual EN/FR release notes with audience filter pills (**Drivers**, **Hosts & Staff**, **Everyone**) linked from all LapDash version badges.
+
+### Changed
+- **Machined Daylight Liquid-Glass Polish (Rounds 11–21)**: Refined borderless two-tier liquid glass contrast, typography, and Aero-Slash × Liquid Optics interactive controls across `user-app`.
+
+### Fixed
+- **Offline Create/Edit Modal Queued Writes (`#170`)**: Wrapped Firestore writes with `commitOrQueueOffline` so Round, Session, Roster, Track, Championship, and Reservation forms close immediately and toast offline-queued status while `persistentLocalCache` saves locally.
+
+---
+
 ## [v0.8.2] - 2026-12-06 (Pre-release / Unstable)
 
 ### Added
