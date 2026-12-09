@@ -5,6 +5,13 @@ Versions marked **(Pre-release / Unstable)** are pre-`1.0.0` or pre-release snap
 
 ---
 
+## [v0.8.4] - 2026-12-09 (Pre-release / Unstable)
+
+### Fixed
+- **Landing Page Kinetic Animations in Production (`#202`, `#203`)**: Removed `@media (prefers-reduced-motion: no-preference)` wrappers around animation rules in `landing-hero-motion.css` and `landing-motion.css` so Angular's production `ShadowCss` view-encapsulation scoper prefixes all `@keyframes` references (`ldLock`, `daylightRise`, `swipeRight`, `swipeLeft`, `flashRow`, `flipOvertake`) while keeping `@media (prefers-reduced-motion: reduce)` overrides intact.
+
+---
+
 ## [v0.8.3] - 2026-12-07 (Pre-release / Unstable)
 
 ### Added
