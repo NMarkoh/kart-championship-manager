@@ -5,6 +5,31 @@ Versions marked **(Pre-release / Unstable)** are pre-`1.0.0` or pre-release snap
 
 ---
 
+## [v0.9.0] - 2026-12-13 (Pre-release / Unstable)
+
+### Added
+- **Weight Classes, Driver Ballast & Per-Round Weigh-In (`#96`)**: Added Championship weight classes (`minWeightKg`, `maxWeightKg`, `ballastStepKg`), Roster driver baseline weights, and a per-Round Weigh-In tab calculating required ballast and compliance badges.
+- **Cross-Heat Kart Rotation & Kart Parity v2 (`#95`, `#106`, `#228`, `#229`)**: Upgraded `drawKarts()` to avoid repeat karts across sessions within a Round with tight-pool warnings, and added Kart Parity v2 pace-delta charts with Round/Championship/League scoping, time-window filters (`Since reset`, `Last 5 rounds`, `All-time`), and non-destructive Fleet Reset dates.
+- **Stewarding & Protests Queue (`#97`, `#107`)**: Added `/protests` subcollection schema, O(1) Firestore security rules, Driver protest submission from Sessions, and a Stewarding Queue UI for reviewing and resolving protests.
+- **Personal Home (Paddock) Hub & Unified Explore Hub (`#218`, `#227`)**: Added Personal Home (`/`) featuring a Favorite Championships carousel with 1-tap pinning, Next Up schedule & quick RSVP cards, Steward/Host attention badges, and My Leagues, alongside a unified Explore hub with Leagues and Global Tracks tabs.
+- **Dedicated Championship Shell & Full-Width Round/Session Workspace (`#215`, `#216`, `#217`)**: Added a dedicated Championship layout with breadcrumb switcher and 4-tab navigation, reworked the Championships tab with Active cards and compact lists, and upgraded Rounds & Sessions into a full-width workspace with swipeable cards and overflow menus.
+- **Round & Session Custom Scoring Override UI (`#238`)**: Added per-Round and per-Session scoring rule override editors directly inside Championship Rounds and Sessions.
+- **League-Local Unofficial Track Layouts, Suggest-a-Layout Queue & Season Tags (`#241`, `#242`)**: Added league-local unofficial track layouts, a moderated Suggest-a-Layout review queue, and optional season tags with filtering on `TrackLayout`.
+- **Optional Real Name App-Wide with Per-League Enforcement (`#235`)**: Made real First and Last Name optional globally while allowing Leagues to enable `requireRealName` with join/RSVP gates and reminder banners.
+- **Auth Form Polish (`#236`)**: Added confirm-password validation, password visibility toggles, and clean Tab focus order across sign-in and registration forms.
+- **Offline Paddock Auto-Cache (`#220`)**: Preloads active Championships, Rounds, Sessions, Reservations, Drivers, and Tracks for member Leagues with an Account Settings toggle for offline trackside use.
+- **Configurable `maxActiveChampionships` Plan Limit (`#195`)**: Enforced active championship limits per League plan tier and synced Free plan defaults.
+
+### Changed
+- **Global Deboxed Icon Buttons & Navbar User Name Styling (`#226`, `#234`)**: Standardized deboxed icon buttons across the app and refined the main navbar user name treatment.
+- **Round Modal & Session Overflow Menu (`#239`, `#240`)**: Moved Create / Edit Round forms into `ModalShellComponent` and consolidated Session edit/delete actions into the Session overflow menu.
+
+### Fixed
+- **Driver Career Stats on My Profile (`#214`)**: Aggregated real career starts, wins, podiums, and fastest laps across claimed League Driver profiles.
+- **Session Results Sorting, Auto-Promotion & Scoring CSV Validation (`#219`, `#237`)**: Sorted session results strictly by finish position on save and load, auto-promoted recorded sessions, and added validation for scoring CSV presets.
+
+---
+
 ## [v0.8.4] - 2026-12-09 (Pre-release / Unstable)
 
 ### Fixed
