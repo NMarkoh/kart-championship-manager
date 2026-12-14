@@ -5,6 +5,24 @@ Versions marked **(Pre-release / Unstable)** are pre-`1.0.0` or pre-release snap
 
 ---
 
+## [v0.9.1] - 2026-12-13 (Pre-release / Unstable)
+
+### Added
+- **Drag-and-Drop Session Results Reordering (`#250`)**: Replaced repeated `↑` / `↓` clicks with a touch-friendly `⋮⋮` drag handle (plus keyboard `ArrowUp` / `ArrowDown` support) and mode-aware live renumbering (`gridPosition` for upcoming grids; `finishPosition` for finished drivers in live/completed sessions).
+- **Auto-Fill Finish Positions & 1-Click Ranking (`#251`)**: Auto-fills missing `finishPosition` values from current table order when marking a session completed (preserving manual positions and keeping `DNF`/`DNS`/`DSQ` unranked), plus **Finish from Order** and **Rank by Best Lap** edit toolbar actions.
+- **Tap-to-Finish Checkered Flag Mode (`#252`)**: Added a mobile-first trackside finish recorder modal with large tap-friendly driver cards, `Finish` / `DNF` / `DNS` / `DSQ` tap modes, Undo/Reset controls, and live podium preview.
+- **Session Laps, Total Time & Toggleable Gap / Int Splits (`#253`)**: Exposed `Laps` and `Total Time` (`mm:ss.mmm`) inputs and a clickable `Gap` / `Int` split column with penalty-adjusted race timing, Qualifying best-lap deltas, and hybrid `+N Lap(s)` formatting.
+
+### Changed
+- **Auto-Synced Linked Global Tracks (`#245`)**: Hydrates linked `OrgTrackDoc` base metadata live from `/global_tracks/{globalId}` at read time while strictly preserving league-local `defaultKartPool`, `lapRecords`, `customLayouts`, and `parityResetAt`, pre-warms linked global docs for offline paddocks, and removes manual **Sync Updates** buttons.
+- **Mobile League Driver Table & Overflow Menu (`#246`)**: Replaced mobile driver cards with a compact horizontally scrollable table featuring sticky row actions behind a `...` overflow menu and a dedicated Edit Driver modal.
+- **Mobile League & Championship Single-Row Navigation (`#248`, `#249`)**: Kept League sub-navigation tabs, Championship 4-tab navigation, and Stewarding filter pills on a single scrollable row with crisp icons on mobile.
+
+### Fixed
+- **Mobile Home Next Up Wrapping (`#247`)**: Allowed League and Championship names in Home **Next Up** cards to wrap cleanly on narrow screens instead of truncating mid-title.
+
+---
+
 ## [v0.9.0] - 2026-12-13 (Pre-release / Unstable)
 
 ### Added
