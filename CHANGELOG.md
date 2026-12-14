@@ -5,6 +5,21 @@ Versions marked **(Pre-release / Unstable)** are pre-`1.0.0` or pre-release snap
 
 ---
 
+## [v0.9.2] - 2026-12-14 (Pre-release / Unstable)
+
+### Added
+- **Round Total Summary Table for Completed Rounds (`#255`)**: Completed rounds now include a read-only **Round Total** summary view (auto-selected by default) ranking participating drivers by combined round points, per-session points breakdown, Fastest Lap / Pole bonus indicators, Championship Standings countback tie-breakers, and a Driver Class filter when 2+ classes exist.
+
+### Changed
+- **Unified Session Header Dropdown (`#256`)**: Replaced the separate horizontal session selector pill bar with a unified header title dropdown showing full session names (plus `Round Total` on completed rounds) and moved `+ Add Session` beside `Protest` / `...` for managers.
+- **Sub-Navigation & Filter Pill Hover Polish (`#257`)**: Replaced background-fill hover boxes on unselected sub-navigation tabs, segmented toggles, and filter pills with subtle text/icon color brightening and a `1px` upward hover lift (respecting `prefers-reduced-motion`).
+
+### Fixed
+- **Cross-Device Favorite Championships Sync (`#258`)**: Persisted pinned/favorite championships to each user's Firestore account (`favoriteChampionshipKeys`) with optimistic local caching and one-time `localStorage` migration so pinned seasons follow drivers across devices and browsers.
+- **Clarified Session Results Penalty Columns (`#259`)**: Renamed edit-mode `+Pos` / `+Sec` headers to **Pos Pen** / **Time Pen** with steward tooltips and collapsed read-only penalties into a single **Penalty** column that stays hidden when no entries have penalties.
+
+---
+
 ## [v0.9.1] - 2026-12-13 (Pre-release / Unstable)
 
 ### Added
