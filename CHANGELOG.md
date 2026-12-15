@@ -5,6 +5,26 @@ Versions marked **(Pre-release / Unstable)** are pre-`1.0.0` or pre-release snap
 
 ---
 
+## [v0.10.0] - 2026-12-15 (Pre-release / Unstable)
+
+### Added
+- **Adaptive League Scoring (`#264`–`#267`)**: Added an optional Adaptive League Scoring mode alongside Traditional Points with 3 one-click league presets (*Balanced Occasional*, *Pure Wheel-to-Wheel*, *Commitment*), fine-tune sliders (*Counted Races %*, *Regular Attendance Bonus %*, *Opponent Strength Weighting*, *Lap-Time Pace Credit*, and optional *Planned Season Races*), gradual cumulative best-slot + tapering bonus aggregation, trackside **Score to Beat** cues on Standings & Paddock Pass, and expandable per-session weight/field/pace breakdowns.
+- **Client-Side Timing Sheet Importer (`#98`)**: Added zero-upload CSV, TSV, and HTML timing-sheet parsing with column auto-detection, fuzzy driver matching, saved league driver aliases, and a diff preview modal before applying results.
+- **Per-Class Standings Scoring, Reverse Grid & CSV Export (`#108`)**: Added independent per-class standings scoring (`scoreByClass`), **Copy Grid from Session** with optional reverse-grid ordering, and RFC-4180 CSV exports for standings and sessions.
+- **Broadcast-Grade Shareable DriverCard & Podium Exports (`#109`, `#272`)**: Added 1-tap `1080×1080` square and `1080×1920` story PNG card generation (with official LapDash branding, Web Share + download fallback, and adaptive decimal support) for Podiums and DriverCards.
+- **Lap Consistency, Points Progression & Head-to-Head Rivalries (`#101`)**: Added a Championship Analytics tab featuring Lap-to-Lap Consistency scoring, a pure-SVG cumulative Points Progression chart, and Head-to-Head Rivalry comparisons.
+- **Mutual Friends List & Rivalry Quick-Compare (`#193`, `#269`)**: Added friend requests, mutual friendships, driver profile friend actions, Quick Rivalry deep-linking, and an accent-harmonized pending requests badge on Account tabs across Light & Dark modes.
+- **Zero-Friction Invite Onboarding (`#102`)**: Added unauthenticated `/invite/:orgId/:code` league previews with 1-tap Google or instant username join and automatic invite redemption.
+- **Global Track Directory Filters, Community Submissions, Thin Links & SVG Silhouettes (`#55`, `#110`, `#147`)**: Converted imported Global Tracks to read-only Thin Links with explicit Unlink support, added region & fleet-type filters, community Track Submissions + admin review queue, per-layout league lap records, and vector SVG track silhouettes.
+
+### Changed
+- **Pit-Board Duotone Icon System (`#273`, `#268`)**: Centralized 16 custom motorsport duotone SVG icons into a reusable icon system across `user-app` (replacing generic inline SVGs including the Settings tab icon).
+- **Floating Specular Rail Navigation (`#271`)**: Upgraded `[ldSlidingTabs]` navigation strips to a borderless transparent floating style with bold active labels, high-contrast active duotone icons, and a `2px` sliding accent rail while keeping segmented toggle controls solid.
+- **Compact Mobile Leaderboards (`#270`)**: Compacted Championship Standings and Track Lap Records tables on narrow mobile viewports so Position, Driver, Class/Stats sublines, and Net Points fit cleanly without wide horizontal scrolling.
+- **UX Simplification & De-Boxed Championship Stats (`#196`, `#198`)**: Streamlined Championship detail headers with hairline stat strips, single-surface tables, and progressive disclosure.
+
+---
+
 ## [v0.9.2] - 2026-12-14 (Pre-release / Unstable)
 
 ### Added
