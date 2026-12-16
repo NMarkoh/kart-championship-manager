@@ -5,6 +5,24 @@ Versions marked **(Pre-release / Unstable)** are pre-`1.0.0` or pre-release snap
 
 ---
 
+## [v0.10.1] - 2026-12-16 (Pre-release / Unstable)
+
+### Added
+- **Home Paddock Quick Jumps**: Added date-independent **Pinned** and **Recently Visited** championship cards on Home with 1-click **Rounds** and **Standings** actions, plus direct league tab jumps.
+- **Championship Standings Poles & Header Sorting**: Added a **Poles** column to Championship Standings alongside clickable column header sorting across **Pos**, **Driver**, **Net Pts**, **Gross**, **W**, **Pod**, **Poles**, **FL**, and individual round columns, with muted zero values (`0`) for `W`, `Pod`, `Poles`, and `FL` to highlight real leaders.
+- **Privacy-Safe Navigation Analytics**: Added a lightweight, anonymous navigation and session-save diagnostics foundation without collecting personally identifiable information.
+
+### Changed
+- **Flat Command Strip Navigation**: Introduced a single consistent back button, desktop `LAPDASH / League / Championship` breadcrumbs, a mobile league switcher + menu drawer, a single-row non-wrapping League command strip (`Overview`, `Championships`, `Drivers`, `Tracks`, `Settings`), and eliminated stacked headers on League Tracks.
+- **Mobile Tables & Readability**: Upgraded race, round, standings, and roster tables to full-bleed layouts on mobile (`< 640px`) with a 3-column mobile race results layout, non-wrapping tabular numbers for lap times, positions, and points, natural multi-line title and name wrapping, and visible mobile button labels.
+- **Complete French (`fr-CA`) Coverage**: Translated all remaining workspace, roster, session, stewarding, and track modals and tabs, and refined French copy to natural Quebec karting terminology.
+
+### Fixed
+- **Scoring & Stats Accuracy**: Counted qualifying fastest laps in `FL` and applied consistent race-with-fallback `W` and `Pod` rules for qualifying-only rounds across Championship Standings, Round Totals, Driver Career Stats, and Adaptive Scoring.
+- **Track Detail Layout Badges**: Stacked season, direction, and custom layout badges beneath the layout title on Track Detail views to prevent badge overlap.
+
+---
+
 ## [v0.10.0] - 2026-12-15 (Pre-release / Unstable)
 
 ### Added
